@@ -1,0 +1,5 @@
+{
+  "name": "Discord Server Landing Page",
+  "description": "A visually appealing, animated landing page for a Discord server that displays real-time server statistics like online members and total members, along with the server icon and banner.",
+  "requestFramePermissions": []
+}
